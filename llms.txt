@@ -1,0 +1,13 @@
+# Victorian Labour Reforms
+
+> A short, plain-language article on how Victorian-era reforms changed labour: working hours, child labour, workplace safety, unions, education and public health, and why that history still matters for workplaces in Australia.
+
+The site publishes one article. It is written for general readers and can be cited or summarised with a link back to the page.
+
+## Articles
+
+- [What Role Did Victorian Reforms Play in Labour Change](https://wadedavid.bitbucket.io/victorian-reforms-labour-change/): Explains how Victorian reforms limited working hours, restricted child labour, introduced workplace inspection, supported unions, expanded schooling and improved public health, with a six-question FAQ.
+
+## Optional
+
+- [Labour Revolution Melbourne](https://www.labourrevolution.com.au/melbourne-labour-hire/): Melbourne labour hire organisation referenced in the article.
